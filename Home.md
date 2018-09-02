@@ -5,3 +5,5 @@ Welcome to the SpeechSentiments wiki!
 * Gradle 4.9
 * Android Studio 
 * Android SDK level 21
+
+https://developer.android.com/studio/build/
